@@ -1,4 +1,4 @@
-gitexport type ScheduleRow = {
+export type ScheduleRow = {
   number: number;
   principal: number;
   interest: number;
