@@ -11,8 +11,8 @@ const chartConfig = {
 } satisfies ChartConfig;
 
 type Props = {
-  principal: number; // loan amount
-  interest: number; // total interest
+  principal: number;
+  interest: number;
 };
 
 export default function RadialChart({ principal, interest }: Props) {
@@ -77,8 +77,15 @@ export default function RadialChart({ principal, interest }: Props) {
         </RadialBarChart>
       </ChartContainer>
 
+      {/* text in the hole of the ring */}
       <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center">
-        <span className="text-lg font-bold">{centerTop}</span>
+        <span
+          className={
+            "font-bold " + (centerTop.length > 10 ? "text-sm" : "text-lg")
+          }
+        >
+          {centerTop}
+        </span>
         <span className="text-muted-foreground text-xs">{centerBottom}</span>
       </div>
     </div>

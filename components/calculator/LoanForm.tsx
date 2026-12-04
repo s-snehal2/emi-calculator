@@ -31,7 +31,6 @@ type Props = {
 };
 
 export default function LoanForm(props: Props) {
-  // The tenure slider goes up to 30 years or 360 months.
   let tenureMax = 30;
   let tenureMaxLabel = "30 yrs";
   if (props.unit === "months") {
@@ -40,7 +39,7 @@ export default function LoanForm(props: Props) {
   }
 
   return (
-    <Card>
+    <Card className="h-full">
       <CardHeader>
         <CardTitle>Loan details</CardTitle>
         <CardDescription>Type a value or drag the slider.</CardDescription>

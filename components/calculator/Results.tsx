@@ -43,7 +43,7 @@ function Row(props: {
 
 function Tile(props: { title: string; value: string }) {
   return (
-    <div className="bg-muted rounded-lg p-4 text-center">
+    <div className="bg-muted rounded-lg p-3 text-center sm:p-4">
       <p className="text-muted-foreground text-xs">{props.title}</p>
       <p className="mt-1 text-lg font-semibold">{props.value}</p>
     </div>
@@ -70,7 +70,9 @@ export default function Results({ isValid, amount, months, emi }: Props) {
       <CardHeader>
         <div className="flex items-center justify-between">
           <CardTitle>Your EMI</CardTitle>
-          <Badge variant="secondary">{months} months</Badge>
+          <Badge variant="secondary">
+            {months} {months === 1 ? "month" : "months"}
+          </Badge>
         </div>
         <CardDescription>Equated monthly instalment</CardDescription>
       </CardHeader>
@@ -81,7 +83,7 @@ export default function Results({ isValid, amount, months, emi }: Props) {
           <p className="text-sm opacity-80">Monthly EMI</p>
           <p
             id="emi"
-            className="mt-1 text-4xl font-bold tracking-tight sm:text-5xl"
+            className="mt-1 text-3xl font-bold tracking-tight sm:text-5xl"
           >
             {formatMoney(emi)}
           </p>

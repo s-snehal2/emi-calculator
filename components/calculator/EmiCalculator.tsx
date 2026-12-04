@@ -59,7 +59,7 @@ export default function EmiCalculator() {
         </div>
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-5">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-5">
         <div className="lg:col-span-2">
           <LoanForm
             amount={amount}
