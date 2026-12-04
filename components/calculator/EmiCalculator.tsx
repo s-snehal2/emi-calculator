@@ -43,14 +43,14 @@ export default function EmiCalculator() {
   }
 
   return (
-    <main className="mx-auto max-w-7xl px-4 py-8">
+    <main className="mx-auto max-w-7xl px-4 py-4">
       {/* page heading */}
-      <div className="mb-8 flex items-center gap-4">
+      <div className="mb-2 flex items-center gap-2">
         <div className="bg-primary text-primary-foreground flex size-12 items-center justify-center rounded-xl">
           <Calculator className="size-6" />
         </div>
         <div>
-          <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
+          <h1 className="text-xl font-bold tracking-tight sm:text-2xl">
             Loan EMI Calculator
           </h1>
           <p className="text-muted-foreground">
